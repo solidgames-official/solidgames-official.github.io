@@ -1,10 +1,1 @@
-# ===================================================================
-# App-ads.txt for PetVenture: Pet Clinic Tycoon (com.solidgames.pet.clinic.idle.tycoon)
-# Domain: solidgames-official.github.io
-# Managed via AdMob 
-# https://solidgames-official.github.io/app-ads.txt
-# ===================================================================
-
-# Cтроки из файла CAS.ai не используются пока https://github.com/cleveradssolutions/App-ads.txt/blob/master/app-ads.txt
-
 google.com, pub-1277398705581406, DIRECT, f08c47fec0942fa0

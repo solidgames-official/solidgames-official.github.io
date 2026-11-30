@@ -7,4 +7,4 @@
 
 # Cтроки из файла CAS.ai не используются пока https://github.com/cleveradssolutions/App-ads.txt/blob/master/app-ads.txt
 
-google.com, pub-4155127615656785, DIRECT, f08c47fec0942fa0
+google.com, pub-1277398705581406, DIRECT, f08c47fec0942fa0
